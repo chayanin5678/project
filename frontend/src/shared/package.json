@@ -1,0 +1,19 @@
+{
+  "name": "ui-core-library",
+  "version": "1.0.0",
+  "description": "Shared UI Core Library - Custom Design System",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["ui", "components", "design-system"],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "@mui/material": "^5.14.0",
+    "@emotion/react": "^11.11.0",
+    "@emotion/styled": "^11.11.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
